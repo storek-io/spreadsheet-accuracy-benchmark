@@ -1,0 +1,11 @@
+period,channel,product,units,unit_price,unit_cost
+prior,Direct,Atlas Pro Kit,2400,260.00,150.00
+prior,Wholesale,Atlas Pro Kit,2100,235.00,150.00
+prior,Direct,Beacon Sensor Pack,3200,145.00,90.00
+prior,Wholesale,Beacon Sensor Pack,2300,130.00,90.00
+prior,Direct,Crestline Dock,800,55.00,32.00
+current,Direct,Atlas Pro Kit,2600,255.00,155.00
+current,Wholesale,Atlas Pro Kit,4600,192.00,178.00
+current,Direct,Beacon Sensor Pack,3500,148.00,90.00
+current,Wholesale,Beacon Sensor Pack,2100,130.00,91.00
+current,Direct,Crestline Dock,900,56.00,32.00

@@ -1,0 +1,6 @@
+order_id,revision,amount,_fivetran_deleted
+A,1,40,FALSE
+B,1,50,FALSE
+B,2,60,FALSE
+C,1,25,FALSE
+D,1,75,TRUE

@@ -1,0 +1,5 @@
+deposit_id,payer,deposit_date,amount,memo
+DEP-501,Northstar Logistics,2026-11-15,14975.00,Wire batch less $25 bank fee
+DEP-502,Harborline Supply,2026-11-16,8150.00,ACH INV-1004
+DEP-503,Redwood Medical,2026-11-19,2000.00,Partial payment on account
+DEP-504,Unknown Wire Sender,2026-11-20,1250.00,Unapplied reference 99812
